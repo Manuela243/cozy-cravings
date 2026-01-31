@@ -1,0 +1,11 @@
+/*main colors of the webpage*/
+:root{
+    color-scheme: light-dark;
+    --title-color: ;
+    --heading-color: ;
+    --caption-txt-color: black;
+}
+/* dark mode ON */
+@media (prefers-color-scheme: dark) {
+    /* custom dark mode styles here */
+}
